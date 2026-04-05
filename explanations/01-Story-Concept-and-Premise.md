@@ -1,5 +1,7 @@
 # Story Concept & Premise
 
+> **Template:** [Story Concept Sheet](../templates/01-story-concept/story-concept-sheet.md)
+
 The first step in writing a novel is crystallizing your idea. You have a kernel of something—maybe just a cool magic system, a character, or a "what if" question. Your job is to get it out of your head and onto paper in a form that actually works.
 
 ## The Idea Blender
@@ -28,7 +30,7 @@ You need to describe your book in one sentence. This is your **Large P plot**—
 - *The Hunger Games*: "A young girl must survive a televised death game and become the face of a rebellion."
 - *Mistborn*: "A street thief must join a heist crew to overthrow an immortal god-king."
 
-Your pitch should fit on one sentence. If it doesn't, you don't understand your story yet. Write it down. Say it out loud. Does it sound interesting? If a stranger wouldn't care, rewrite it.
+Your pitch should fit in one sentence. If it doesn't, you don't understand your story yet. Write it down. Say it out loud. Does it sound interesting? If a stranger wouldn't care, rewrite it.
 
 ## Genre & Tone Promise
 
@@ -71,42 +73,3 @@ Sanderson identifies three types of writers:
 - **Hybrid**: Sanderson's approach. Know the major plot points (your "markers on a map"), but write discovery between them.
 
 Most successful writers are hybrids. Your first five books are about discovering *your* process. Don't force yourself into someone else's method. Experiment. If outlining kills your joy, don't outline. If discovery writing leaves you lost, outline more.
-
----
-
-## Story Concept Sheet
-
-Fill this out before writing chapter one. This is your north star.
-
-**Working Title:**
-(It will change. That's fine.)
-
-**Elevator Pitch (1–2 sentences):**
-(Your Large P plot. One sentence is best.)
-
-**Idea Sources (What are you blending?):**
-(List the 2–4 ideas or stories you're mixing together.)
-
-**Genre & Subgenre:**
-(e.g., "Fantasy heist" or "romantic sci-fi" or "grimdark detective thriller")
-
-**Tone (1–3 adjectives):**
-(e.g., "witty, dark, hopeful" or "gritty, fast-paced, intimate")
-
-**Major Dramatic Question:**
-(What question does your story answer? Make it specific.)
-
-**Target Word Count:**
-(80k? 100k? 120k? Pick a number and commit.)
-
-**Daily Word Goal:**
-(Realistic words per day. Most writers hit 1,000–2,000.)
-
-**Process Type:**
-(Architect / Gardener / Hybrid — and why you chose it)
-
-**Comparable Titles (The Pitch):**
-("It's like *[Book X]* meets *[Book Y]*" — two real books your concept echoes)
-
-**Story Concept Sentence (Get weird with it):**
-(Write your elevator pitch again, but weirder. What's the actual cool bit? What would make you want to read this book?)

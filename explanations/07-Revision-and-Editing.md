@@ -1,5 +1,7 @@
 # Revision & Editing
 
+> **Templates:** [Revision Bug List](../templates/07-revision/revision-bug-list.md) · [Draft Pass Checklist](../templates/07-revision/draft-pass-checklist.md) · [Beta Reader Feedback Form](../templates/07-revision/beta-reader-feedback.md)
+
 ## 1. Sanderson's 5-Draft System
 
 **Draft 1 — Getting It Down**
@@ -61,55 +63,3 @@ Not mandatory for success, but structured feedback accelerates learning.
 ## 6. When It's Done
 
 A project is done when you can't make significant improvements—further revision produces *different* versions, not *better* ones. Write your first 5 books to learn writing, not to publish. The product of your writing time is *you*, the writer you become, not just the novel.
-
----
-
-## TEMPLATE 1: Revision Bug List
-
-| # | Issue | Type | Severity | Location | Fix Description | Status |
-|---|-------|------|----------|----------|-----------------|--------|
-| | | Plot/Character/Pacing/Prose/World | Critical/Major/Minor | Ch#/Scene | | Open/In Progress/Fixed |
-| | | | | | | |
-
-## TEMPLATE 2: Draft Pass Checklist
-
-**Draft 2 (Structure):**
-- [ ] Does the Big Plot hold up from start to finish?
-- [ ] Are all promises made in Ch1 paid off?
-- [ ] Does every chapter have a subplot that drives the main plot?
-- [ ] Are there signposts of progress throughout?
-- [ ] Is the midpoint twist impactful enough?
-- [ ] Does the climax feel earned (surprising yet inevitable)?
-- [ ] Are there any "gorillas in a phone booth"?
-- [ ] Can any subplots be cut without losing story?
-
-**Draft 3 (Characters):**
-- [ ] Are character motivations consistent throughout?
-- [ ] Does each character have a distinct voice? (3-characters-no-tags test)
-- [ ] Do character arcs complete? (from ___ to ___)
-- [ ] Are all character introductions earning their keep?
-- [ ] PCR check: Is the protagonist proactive enough?
-- [ ] Do readers have reason to care about the characters by Ch3?
-
-**Draft 4 (Prose & Pacing):**
-- [ ] Cut 10% of word count
-- [ ] Remove or convert info dumps
-- [ ] Check pacing variation (action/reflection balance)
-- [ ] Cut navelgazing (excessive introspection)
-- [ ] Ensure concrete sensory language (show, don't tell)
-- [ ] Strengthen chapter hooks and endings
-- [ ] Dialog check: remove "said angrily"-style crutches
-
-## TEMPLATE 3: Beta Reader Feedback Form
-
-Give beta readers these questions:
-
-1. Where did you feel bored or want to skim?
-2. Where were you confused?
-3. Where did you consider putting the book down?
-4. What did you think was going to happen? (at chapters 5, 10, 15, 20...)
-5. Which characters did you like most/least? Why?
-6. Did the ending satisfy you? Why or why not?
-7. What promises did you feel the book made early on?
-8. Were those promises kept?
-9. Was there anything that felt "off" that you can't quite explain?

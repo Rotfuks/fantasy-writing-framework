@@ -1,5 +1,7 @@
 # Characters
 
+> **Templates:** [Character Sheet](../templates/03-characters/character-sheet.md) · [Character Contrast Grid](../templates/03-characters/character-contrast-grid.md)
+
 ## 1. The PCR Triangle — Proactive, Capable, Relatable
 
 Not all characters need all three equally. The key is understanding which dimension to emphasize, and knowing that characters typically excel in one, are adequate in another, and must *learn* the third.
@@ -89,70 +91,3 @@ Some stories need more introspection (character-driven, literary) versus action 
 ## 8. Writing Characters from Different Backgrounds
 
 Read *primary sources*—blogs, vlogs, interviews, memoirs. People don't fit molds. If your character comes from a background different from yours, have people from that background read your work. Authenticity matters.
-
----
-
----
-
-# TEMPLATES
-
-## Template 1: Character Sheet
-
-**Character Name:**
-
-**Role:** (protagonist / antagonist / mentor / sidekick / love interest / other)
-
-**One-Line Description:**
-
-**PCR Profile:**
-- Proactivity (Low / Medium / High): How does this character drive action?
-- Capability (Low / Medium / High): In what specific domain?
-- Relatability (Low / Medium / High): Through what trait or choice?
-
-**Motivation:**
-- What do they WANT? (surface goal)
-- What do they NEED? (deeper requirement for growth)
-- Why can't they have it? (external or internal obstacle)
-- What must they sacrifice?
-- What failure will they never repeat?
-- What don't they want others to know?
-
-**Personality:**
-- How do they pursue goals? (passive / aggressive / strategic / impulsive / reflective / other)
-- How would they react to [shared story event]? (opposite of how Character B would)
-- What makes their VOICE distinct? (speech patterns, vocabulary, tics, accent, sentence length)
-
-**Quirks:** (2-3 recognizable, specific traits)
-
-**Flaws:** (What do they need to overcome?)
-
-**Restrictions:** (What moral boundaries won't they cross?)
-
-**Limitations:** (External constraints imposed on them)
-
-**Arc Type:** (Growth / Anti-Growth / Apprentice / Iconic)
-- Arc Summary: From ________ to ________
-- Key moment where arc shifts:
-
-**Backstory:** (3-5 formative events that shaped them)
-
-**Relationships:**
-- To [Character A]: (and how this evolves)
-- To [Character B]: (and how this evolves)
-
----
-
-## Template 2: Character Contrast Grid
-
-Use this to differentiate characters and catch when voices feel too similar.
-
-| Trait | Character A | Character B | Character C |
-|-------|-----------|-----------|-----------|
-| Reaction to [shared event] | | | |
-| Speech pattern (length, vocabulary, tics) | | | |
-| Core motivation | | | |
-| Greatest fear | | | |
-| How they show love/care | | | |
-| Flaw | | | |
-| What they're good at | | | |
-| What they'd never do | | | |

@@ -1,36 +1,39 @@
 # Writing Framework
 ### Based on Brandon Sanderson's Writing Lectures
 
-This framework distills Sanderson's university writing course into a practical toolkit for writing your first novel. Each section has two parts: a short explanation with examples (max 1 page per concept), and blank templates you fill out for your book.
-
-**Work through these roughly in order, but loop back as your story develops.**
+This framework distills Sanderson's university writing course into a practical toolkit for writing your first novel.
 
 ---
 
-## The Framework
+## How to Use This
 
-| # | Section | What It Covers | Key Templates |
-|---|---------|---------------|---------------|
-| 01 | [Story Concept & Premise](01-Story-Concept-and-Premise.md) | Idea blending, elevator pitch, genre/tone, dramatic question, process type | Story Concept Sheet |
-| 02 | [World Building & Magic Systems](02-World-Building-and-Magic-Systems.md) | 3 pillars, depth over breadth, exposition technique, Sanderson's 3 Laws of Magic | World Bible, Magic System Worksheet |
-| 03 | [Characters](03-Characters.md) | PCR triangle, motivation/personality/quirks, flaws vs restrictions vs limitations, arcs, viewpoints, dialog | Character Sheet, Character Contrast Grid |
-| 04 | [Plot Structure & Promises](04-Plot-Structure-and-Promises.md) | Conflict, Big P vs little p, Promises/Progress/Payoff, 10 plot frameworks, escalation | Plot Architecture Sheet, Promise Tracker, Subplot Tracker |
-| 05 | [Outlining & Scene Writing](05-Outlining-and-Scene-Writing.md) | 3 outlining approaches, chapter design, pacing, dialog craft, showing vs telling, exposition | Chapter Outline, Scene Checklist, Book Outline Grid |
-| 06 | [Foreshadowing & Mysteries](06-Foreshadowing-and-Mysteries.md) | Chekhov's Gun, red herrings, "make them forget" technique, plausible deniability | Foreshadowing Tracker, Red Herring Planner, Mystery Tracker, Chekhov's Gun Audit |
-| 07 | [Revision & Editing](07-Revision-and-Editing.md) | 5-draft system, bug list/kanban approach, common problems, beta readers | Revision Bug List, Draft Pass Checklist, Beta Reader Feedback Form |
+The framework has two parts:
+
+**`explanations/`** — Learn the craft. Short, example-driven guides on each aspect of book writing. Read these to understand *why* and *how*. Max 1 page per concept.
+
+**`templates/`** — Build your book. Blank worksheets organized into numbered subfolders that match the explanations. Each template links back to its explanation. Copy the folder for your current step into your book's working directory and fill them in.
+
+### Getting Started
+
+1. Read `explanations/01-Story-Concept-and-Premise.md`
+2. Copy `templates/01-story-concept/` and fill out the story concept sheet
+3. Move on to the next numbered folder when you're ready
+4. Loop back as your story develops — this isn't strictly linear
 
 ---
 
-## Suggested Workflow
+## Framework Map
 
-1. **Concept** — Fill out the Story Concept Sheet (01). Get your elevator pitch and dramatic question nailed down.
-2. **World & Magic** — Build your world and magic system (02). Keep it deep, not wide.
-3. **Characters** — Create character sheets for your main cast (03). Make sure their PCR profiles and arcs are clear.
-4. **Plot** — Map your Big P plot, promises, and subplots (04). Pick your plot framework(s).
-5. **Outline** — Build your chapter-by-chapter outline (05). Use the Book Outline Grid.
-6. **Write Draft 1** — Just write. Don't revise. Explore. Throw stuff at the wall.
-7. **Foreshadowing Pass** — Use the trackers (06) to plant seeds, add red herrings, audit Chekhov's Guns.
-8. **Revise** — Follow the 5-draft system (07). Use the bug list. Get beta readers.
+| Step | Explanation | Templates Folder |
+|------|-----------|-----------------|
+| **1. Concept** | [Story Concept & Premise](explanations/01-Story-Concept-and-Premise.md) | [`01-story-concept/`](templates/01-story-concept/) — Story Concept Sheet |
+| **2. World** | [World Building & Magic Systems](explanations/02-World-Building-and-Magic-Systems.md) | [`02-world-and-magic/`](templates/02-world-and-magic/) — World Bible · Magic System Worksheet |
+| **3. Characters** | [Characters](explanations/03-Characters.md) | [`03-characters/`](templates/03-characters/) — Character Sheet _(copy per character)_ · Contrast Grid |
+| **4. Plot** | [Plot Structure & Promises](explanations/04-Plot-Structure-and-Promises.md) | [`04-plot-structure/`](templates/04-plot-structure/) — Plot Architecture · Promise Tracker · Subplot Tracker |
+| **5. Outline** | [Outlining & Scene Writing](explanations/05-Outlining-and-Scene-Writing.md) | [`05-outlining-and-scenes/`](templates/05-outlining-and-scenes/) — Book Outline Grid · Chapter Outline _(copy per chapter)_ · Scene Checklist |
+| **6. Write** | _Just write. Don't revise. Get Draft 1 done._ | |
+| **7. Foreshadow** | [Foreshadowing & Mysteries](explanations/06-Foreshadowing-and-Mysteries.md) | [`06-foreshadowing/`](templates/06-foreshadowing/) — Foreshadowing Tracker · Chekhov's Gun Audit |
+| **8. Revise** | [Revision & Editing](explanations/07-Revision-and-Editing.md) | [`07-revision/`](templates/07-revision/) — Revision Bug List · Draft Pass Checklist · Beta Reader Feedback |
 
 ---
 
@@ -48,6 +51,6 @@ This framework distills Sanderson's university writing course into a practical t
 
 ## Reference
 
-- Your original lecture notes: [Writing Rules.md](Writing%20Rules.md)
+- Original lecture notes: [Writing Rules.md](Writing%20Rules.md)
 - Sanderson's lecture notes: [brandonsanderson.com/blogs/blog/tagged/2025-lecture-notes](https://www.brandonsanderson.com/blogs/blog/tagged/2025-lecture-notes)
 - Full lecture playlist: [YouTube](https://www.youtube.com/playlist?list=PLSH_xM-KC3ZvzkfVo_Dls0B5GiE2oMcLY)

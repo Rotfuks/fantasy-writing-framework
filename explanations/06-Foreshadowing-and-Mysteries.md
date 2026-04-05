@@ -1,5 +1,7 @@
 # Foreshadowing & Mysteries
 
+> **Templates:** [Foreshadowing Tracker](../templates/06-foreshadowing/foreshadowing-tracker.md) · [Chekhov's Gun Audit](../templates/06-foreshadowing/chekhovs-gun-audit.md)
+
 ## 1. Why Foreshadowing Matters
 
 Payoffs should feel **"surprising yet inevitable."** Foreshadowing creates the "inevitable" part. Without it, solutions feel like deus ex machina — readers feel cheated. With too much, there's no surprise. The balance is the art.
@@ -49,43 +51,3 @@ Plant a seed, then bury it under other plot developments. When the payoff arrive
 ## 6. Plausible Deniability
 
 Make readers believe the promise might NOT be fulfilled. Use escalation of obstacles: *Is Frodo eaten by the spider? Is the quest over?* Red herrings hint that the promise is broken. But no! It still pays off. This creates tension and makes the payoff more satisfying.
-
----
-
-## TEMPLATES
-
-### Template 1: Foreshadowing Tracker
-
-| Seed Planted | Chapter Planted | What It Foreshadows | How It's Disguised | Payoff Chapter | Payoff Scene | Status |
-|---|---|---|---|---|---|---|
-| | | | | | | Planted / Reinforced / Paid Off |
-| | | | | | | Planted / Reinforced / Paid Off |
-| | | | | | | Planted / Reinforced / Paid Off |
-
-### Template 2: Red Herring Planner
-
-| Red Herring | What Readers Will Think | Real Explanation | Where Planted | Where Revealed | Does It Play Fair? |
-|---|---|---|---|---|---|
-| | | | | | Yes / No |
-| | | | | | Yes / No |
-| | | | | | Yes / No |
-
-### Template 3: Mystery & Revelation Tracker
-
-Use this for information-based plots (whodunits, conspiracy reveals, character secrets).
-
-| Mystery/Question | When Introduced | Clues Given (Ch#) | Red Herrings (Ch#) | When Answered | Answer | Reader Pacing Match? |
-|---|---|---|---|---|---|---|
-| | | | | | | Yes / No |
-| | | | | | | Yes / No |
-| | | | | | | Yes / No |
-
-### Template 4: Chekhov's Gun Audit
-
-Use this in revision to catch loose threads.
-
-| Element Introduced | Chapter | Does It Pay Off? | If Yes, Where? | If No, Remove or Add Payoff? |
-|---|---|---|---|---|
-| | | Yes / No | | |
-| | | Yes / No | | |
-| | | Yes / No | | |

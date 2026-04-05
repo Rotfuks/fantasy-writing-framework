@@ -1,5 +1,7 @@
 # Plot Structure & Promises
 
+> **Templates:** [Plot Architecture Sheet](../templates/04-plot-structure/plot-architecture.md) · [Promise Tracker](../templates/04-plot-structure/promise-tracker.md) · [Subplot Tracker](../templates/04-plot-structure/subplot-tracker.md)
+
 ## 1. The Story Is the Conflict
 
 A list of facts is not a story. **Conflict drives everything.** Obstacles should force, reinforce, or show failure in character growth.
@@ -75,9 +77,6 @@ A-Plot and B-Plot can use different progress types. Mix them to vary pacing.
 - Payoff: "Defeat this warlord, but now his empire crumbles and creates a power vacuum you must fill."
 
 **Twist Technique:** Promise one thing, make them wish for something else, deliver what they wished for.
-- Promise: "Hero escapes prison."
-- Make them wish: "Hero breaks free but enemy army surrounds the facility."
-- Payoff: "They all die fighting free, but their sacrifice matters."
 
 **Plausible Deniability:** Make readers believe the promise WON'T happen.
 - Stack escalating obstacles
@@ -146,95 +145,3 @@ Options:
 - *Hang a lantern on it:* Acknowledge the oddness directly (makes it intentional)
 - *Remove it:* Cut the scene entirely
 - *Integrate it:* Weave it into character or plot
-
----
-
-## Templates & Worksheets
-
-### Template 1: Plot Architecture Sheet
-
-**Big P Plot (1 sentence):**
-_________________________________________________
-
-**Major Dramatic Question (what the reader wants answered):**
-_________________________________________________
-
-**Plot Framework(s) being used:**
-_________________________________________________
-
-**Act 1 Summary:**
-- Status Quo:
-  _________________________________________________
-- Inciting Incident:
-  _________________________________________________
-- Plot Point 1 (point of no return):
-  _________________________________________________
-
-**Act 2 Summary:**
-- Rising Complications (3-5 escalating obstacles):
-  1. _________________________________________________
-  2. _________________________________________________
-  3. _________________________________________________
-  4. _________________________________________________
-  5. _________________________________________________
-- Midpoint Twist:
-  _________________________________________________
-- Lowest Point:
-  _________________________________________________
-
-**Act 3 Summary:**
-- Final Attempt:
-  _________________________________________________
-- Climax:
-  _________________________________________________
-- Resolution:
-  _________________________________________________
-
----
-
-### Template 2: Promise Tracking Sheet
-
-| Promise | Type (Tone/Plot/Character) | Where Made (Ch#) | Progress Signposts | Payoff (Ch#) | Twist/Escalation? |
-|---|---|---|---|---|---|
-| | | | | | |
-| | | | | | |
-| | | | | | |
-| | | | | | |
-| | | | | | |
-
----
-
-### Template 3: Subplot Tracker
-
-| Subplot Name | Type (p-plot) | Character(s) | Promise | Progress Type | Connects to P-Plot How? | Payoff (Ch#) |
-|---|---|---|---|---|---|---|
-| | | | | | | |
-| | | | | | | |
-| | | | | | | |
-| | | | | | | |
-| | | | | | | |
-
----
-
-## Quick Reference: Escalation Checklist
-
-- [ ] First obstacle is surmountable but unexpected
-- [ ] Second obstacle is bigger/requires learning
-- [ ] Third obstacle challenges assumptions
-- [ ] Each subsequent obstacle forces character growth
-- [ ] Final obstacle requires everything they've learned
-- [ ] Payoff feels earned, not random
-- [ ] Reader sees why each step was necessary
-
----
-
-## Red Marks to Watch
-
-- **Slow pacing with no payoff signpost** → reader puts book down
-- **Tone inconsistency** → reader confused about what story this is
-- **Character promise not addressed** → reader feels unmoored
-- **Scene that doesn't connect to A or B plot** → cut it or integrate it
-- **Obstacle that doesn't force growth** → padding
-- **Progress feels stalled for 20+ pages** → add signposts or cut
-
-Remember: *Boring isn't a genre. Escalation is.*

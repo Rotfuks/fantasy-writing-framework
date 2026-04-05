@@ -1,5 +1,7 @@
 # Outlining & Scene Writing
 
+> **Templates:** [Chapter Outline](../templates/05-outlining-and-scenes/chapter-outline.md) · [Scene Checklist](../templates/05-outlining-and-scenes/scene-checklist.md) · [Book Outline Grid](../templates/05-outlining-and-scenes/book-outline-grid.md)
+
 Turn your plot, characters, and world into a chapter-by-chapter plan. Then write scenes that grip readers.
 
 ---
@@ -90,83 +92,3 @@ Show a flaw through action (character makes a bad choice) rather than telling th
 ### Throwing Away First Chapters
 
 Very common to rewrite your opening AFTER finishing the book. When you know your story's core, you'll know what the beginning needs. Don't over-invest in early chapters during the first draft.
-
----
-
-## TEMPLATES
-
-### Template 1: Chapter Outline (copy per chapter)
-
-```
-Chapter #: ___
-
-Viewpoint Character: ___
-
-p-plot Focus (what's this chapter about?): ___
-
-Chapter Promise (what hooks the reader?): ___
-
-Key Events:
-  1. ___
-  2. ___
-  3. ___
-
-Progress Signpost (what moves forward?): ___
-
-Character Development (what changes/is revealed?): ___
-
-World Building Woven In: ___
-
-Chapter Payoff / Hook to Next: ___
-
-Connects to P-Plot by: ___
-```
-
-### Template 2: Scene Checklist (for each scene within a chapter)
-
-- [ ] Scene has a mini-conflict or tension
-- [ ] At least one character WANTS something in this scene
-- [ ] Dialog reveals character personality (not just information)
-- [ ] World building woven in naturally (not info-dumped)
-- [ ] Scene moves at least one plot thread forward
-- [ ] Concrete sensory details used (not abstract descriptions)
-- [ ] Scene ends with a hook or emotional resonance
-
-### Template 3: Book Outline Grid
-
-Copy this table and fill it for each chapter:
-
-| Ch# | Viewpoint | p-plot | P-Plot Progress | Promise | Payoff/Hook | Pacing | Notes |
-|-----|-----------|--------|-----------------|---------|-------------|--------|-------|
-|  1  |           |        |                 |         |             |        |       |
-|  2  |           |        |                 |         |             |        |       |
-|  3  |           |        |                 |         |             |        |       |
-|  4  |           |        |                 |         |             |        |       |
-|  5  |           |        |                 |         |             |        |       |
-|  6  |           |        |                 |         |             |        |       |
-|  7  |           |        |                 |         |             |        |       |
-|  8  |           |        |                 |         |             |        |       |
-|  9  |           |        |                 |         |             |        |       |
-| 10  |           |        |                 |         |             |        |       |
-| 11  |           |        |                 |         |             |        |       |
-| 12  |           |        |                 |         |             |        |       |
-| 13  |           |        |                 |         |             |        |       |
-| 14  |           |        |                 |         |             |        |       |
-| 15  |           |        |                 |         |             |        |       |
-| 16  |           |        |                 |         |             |        |       |
-| 17  |           |        |                 |         |             |        |       |
-| 18  |           |        |                 |         |             |        |       |
-| 19  |           |        |                 |         |             |        |       |
-| 20  |           |        |                 |         |             |        |       |
-| 21  |           |        |                 |         |             |        |       |
-| 22  |           |        |                 |         |             |        |       |
-| 23  |           |        |                 |         |             |        |       |
-| 24  |           |        |                 |         |             |        |       |
-| 25  |           |        |                 |         |             |        |       |
-| 26  |           |        |                 |         |             |        |       |
-| 27  |           |        |                 |         |             |        |       |
-| 28  |           |        |                 |         |             |        |       |
-| 29  |           |        |                 |         |             |        |       |
-| 30  |           |        |                 |         |             |        |       |
-
-**Pacing column**: Mark as Fast, Medium, or Slow based on your intent for that chapter.
